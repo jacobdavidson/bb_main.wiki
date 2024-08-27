@@ -4,7 +4,11 @@
 
 ### Example - Getting Started
 To test the video processing pipeline, use the example jupyter notebook on Colab.  You can track an example video or upload your own.
-- [Colab example notebook]()
+
+### Example - Getting Started
+To test the video processing pipeline, use the example Jupyter notebook on Colab. You can track an example video or upload your own.
+- Beesbook tracking example:  [![Open Beesbook tracking example in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Vu2uMKjWL0ixYmqeAOh4977JHoRoGCk2?usp=sharing)
+
 
 To install locally, run the install script (tested on Ubuntu 20+ and Mac), and get started with the example jupyter notebook (run in the installed 'beesbook' environment).
 - [Install script](https://github.com/BioroboticsLab/bb_main/blob/update/code/install_update_beesbook_pipeline.sh)
