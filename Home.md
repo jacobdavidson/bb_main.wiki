@@ -28,6 +28,6 @@ Publications using the BeesBook system
 * [How honeybees respond to heat stress from the individual to colony level (Jhawar et al. 2023)](https://royalsocietypublishing.org/doi/abs/10.1098/rsif.2023.0290)
 * [Machine learning reveals the waggle drift’s role in the honey bee dance communication system (Dormagen et al. 2023)](https://academic.oup.com/pnasnexus/article-abstract/2/9/pgad275/7251052)
 
-
+![](https://github.com/BioroboticsLab/bb_main/blob/master/images/beesbook_detections.jpg?raw=True)
 
 
