@@ -3,9 +3,6 @@
 
 
 ### Example - Getting Started
-To test the video processing pipeline, use the example jupyter notebook on Colab.  You can track an example video or upload your own.
-
-### Example - Getting Started
 To test the video processing pipeline, use the example Jupyter notebook on Colab. You can track an example video or upload your own.
 - Beesbook tracking example:  [![Open Beesbook tracking example in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Vu2uMKjWL0ixYmqeAOh4977JHoRoGCk2?usp=sharing)
 
