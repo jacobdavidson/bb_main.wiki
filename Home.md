@@ -5,14 +5,15 @@ This wiki provides an overview of the required hardware and software to set up a
 
 ## Sections
 
-1. Introduction (this page)
-2. [Hardware Setup](Hardware-Beesbook)
-3. [Software: Detection and Tracking Pipeline](Software-Beesbook)
-4. [Software: Legacy](Software-Legacy)
-5. [Tools for data Analysis and running](Tools-Data-Analysis)
-6. [Waggle Dance Detection](Waggle-Dance)
+1. **Introduction (this page)**
+2. **[Hardware Setup](Hardware-Beesbook)**
+3. **[Software: Detection and Tracking Pipeline](Software-Beesbook)**
+4. **[Software: Legacy](Software-Legacy)**
+5. **[Tools for data analysis and running](Tools-Data-Analysis)**
+6. **[Waggle Dance Detection](Waggle-Dance)**
 
 
+## 
 
 Want to know what the BeesBook system is? Read these papers:
 * [BeesBook Concept (Wario et al. 2015)](https://www.frontiersin.org/articles/10.3389/fevo.2015.00103/full)
