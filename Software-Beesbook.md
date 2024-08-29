@@ -12,11 +12,12 @@ To install locally, run the install script (tested on Ubuntu 20+ and Mac), and g
 - [Example notebook](https://github.com/BioroboticsLab/bb_main/blob/update/code/Example_Video_Tracking_with_Beesbook.ipynb)
 
 ## Packages
-The following tools are used to process to video files and extract individual bee detections and tracks, and perform related functions.  The core packages include bb_binary, bb_pipeline, bb_tracking, bb_behavior, and bb_utils.  Other useful tools include bb_analysis, beesbook_backend, and beetag_app.
+The following tools are used to process to video files and extract individual bee detections and tracks, and perform related functions.  The core packages include bb_binary, bb_pipeline, bb_pipeline_models, bb_tracking, bb_behavior, and bb_utils.  Other useful tools include bb_analysis, beesbook_backend, and beetag_app.
 
 ### Localizing and Detection Pipeline
-The toolchain to localize bees and decode tags in images and videos can be found here:
+The toolchain to localize bees and decode tags in images and videos can be found here, along with the trained models to run detection and tracking
 - [bb_pipeline](https://github.com/BioroboticsLab/bb_pipeline)
+- [bb_pipeline_models](https://github.com/BioroboticsLab/bb_pipeline_models)
 
 The resulting data will be stored in the bb_binary format:
 - [bb_binary](https://github.com/BioroboticsLab/bb_binary)
@@ -45,3 +46,7 @@ Android-App to decode markers with your phone:
 - [beetag_app](https://github.com/BioroboticsLab/beetag_app)
 
 <img src="https://github.com/BioroboticsLab/bb_main/blob/master/images/beetag_app.jpg?raw=True" width="400">
+
+### Monitoring 
+Code to periodically send images and calculated quantities from current recordings to a Telegram messenger bot:
+- [bb_monitor](https://github.com/BioroboticsLab/bb_monitor/)
